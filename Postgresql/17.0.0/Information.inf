@@ -17,10 +17,9 @@ KERNELDEPENDENCIES
 OPTIONS
     name: Server
     description: Enable server support
-    active: false
     dependencies:
     kernelDependencies:
 
 UNIQUEDEPENDENCIES
-UNIQUEOPTIONS
+OPTIONGROUPS
 ALLOWCODEPENDENCIES
