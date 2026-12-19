@@ -11,8 +11,8 @@ DESCRIPTION
 WEBSITE
     https://www.postgresql.org/
 DEPENDENCIES
-        @SystemUsers-Main:Postgres>=0.1.0
-        @SystemBase-Main:SystemBase>=0.2.0
+    @SystemUsers-Main:Postgres>=0.1.0
+    @SystemBase-Main:SystemBase>=0.2.0
 OPTIONS
     name: Server
     description: Enable server support
