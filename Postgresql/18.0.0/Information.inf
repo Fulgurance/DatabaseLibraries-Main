@@ -13,13 +13,6 @@ WEBSITE
 DEPENDENCIES
         @SystemUsers-Main:Postgres>=0.1.0
         @SystemBase-Main:SystemBase>=0.2.0
-KERNELDEPENDENCIES
 OPTIONS
     name: Server
     description: Enable server support
-    dependencies:
-    kernelDependencies:
-
-UNIQUEDEPENDENCIES
-OPTIONGROUPS
-ALLOWCODEPENDENCIES
