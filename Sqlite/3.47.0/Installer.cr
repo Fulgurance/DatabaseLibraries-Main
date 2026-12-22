@@ -3,7 +3,7 @@ class Target < ISM::Software
     def configure
         super
 
-        configureSource(arguments:  "--prefix=/usr      \
+        runConfigureCommand(arguments:  "--prefix=/usr      \
                                     --disable-static    \
                                     --enable-fts{4,5}   \
                                     CPPFLAGS=\" -DSQLITE_ENABLE_COLUMN_METADATA=1   \
@@ -11,20 +11,20 @@ class Target < ISM::Software
                                                 -DSQLITE_ENABLE_DBSTAT_VTAB=1       \
                                                 -DSQLITE_SECURE_DELETE=1            \
                                                 -DSQLITE_ENABLE_FTS3_TOKENIZER=1\"",
-                        path:       buildDirectoryPath)
+                        path:       buildPath)
     end
     
     def build
         super
 
-        makeSource(path: buildDirectoryPath)
+        runMakeCommand(path: buildPath)
     end
     
     def prepareInstallation
         super
 
-        makeSource( arguments:  "DESTDIR=#{builtSoftwareDirectoryPath}#{rootPath} install",
-                    path:       buildDirectoryPath)
+        runMakeCommand( arguments:  "DESTDIR=#{stagedPath} install",
+                    path:       buildPath)
     end
 
 end
