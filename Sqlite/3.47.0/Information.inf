@@ -10,3 +10,13 @@ WEBSITE
     https://sqlite.org
 DEPENDENCIES
     @SystemBase-Main:SystemBase>=0.2.0
+ALLOWEDLOCALTOOLS
+    name: Configure
+    type: Script
+    location: Source
+    path: configure
+    phases: Configure
+ALLOWEDARGUMENTS
+    tool: Configure
+    sequence: --prefix=/usr --disable-static --enable-fts{4,5} CPPFLAGS=" -DSQLITE_ENABLE_COLUMN_METADATA=1 -DSQLITE_ENABLE_UNLOCK_NOTIFY=1 -DSQLITE_ENABLE_DBSTAT_VTAB=1 -DSQLITE_SECURE_DELETE=1 -DSQLITE_ENABLE_FTS3_TOKENIZER=1"
+    phases: Configure
