@@ -9,6 +9,7 @@ DESCRIPTION
 WEBSITE
     https://www.postgresql.org/
 DEPENDENCIES
+    @ProgrammingTools-Main:Meson>=1.6.0
     @SystemUsers-Main:Postgres>=0.1.0
     @SystemBase-Main:SystemBase>=0.2.0
 OPTIONS
