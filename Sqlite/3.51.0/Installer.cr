@@ -12,20 +12,20 @@ class Target < ISM::Software
                                                 -DSQLITE_ENABLE_DBSTAT_VTAB=1       \
                                                 -DSQLITE_SECURE_DELETE=1            \
                                                 -DSQLITE_ENABLE_FTS3_TOKENIZER=1\"",
-                     path: buildPath)
+                     path: inSourceBuildPath)
     end
     
     def build
         super
 
-        runMakeCommand(path: buildPath)
+        runMakeCommand(path: inSourceBuildPath)
     end
     
     def prepareInstallation
         super
 
         runMakeCommand( arguments:  "DESTDIR=#{stagedPath} install",
-                    path:       buildPath)
+                    path:       inSourceBuildPath)
     end
 
 end

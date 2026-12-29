@@ -10,19 +10,13 @@ WEBSITE
     https://www.postgresql.org/
 DEPENDENCIES
     @SystemUsers-Main:Postgres>=0.1.0
-
     @SystemBase-Main:SystemBase>=0.2.0
 BUILDDEPENDENCIES
     @SystemBase-Main:SystemBase>=0.2.0
-
     @Shells-Main:Bash
-
     @ProgrammingTools-Main:Binutils
-
     @Utilities-Main:Coreutils
-
     @ProgrammingTools-Main:Gcc
-
     @ProgrammingTools-Main:Make
 OPTIONS
     name: Server
